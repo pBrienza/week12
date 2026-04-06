@@ -1,0 +1,35 @@
+samples/.DS_Store
+samples/Alto Flute/.DS_Store
+Step2-StepSeqSamples/.DS_Store
+Step4-NodeMySamples/samples/Alto Flute/.DS_Store
+Step6-StepSeqNode/samples/Alto Flute/.DS_Store
+Step3-NodeFiles/my files/project A/.DS_Store
+Step2-StepSeqSamples/samples/Piano/.DS_Store
+Step7-StepSeqChords/node_modules/.DS_Store
+Step5-expressServer/node_modules/.DS_Store
+Step6-StepSeqNode/node_modules/.DS_Store
+Step2-StepSeqSamples/samples/.DS_Store
+Step4-NodeMySamples/samples/.DS_Store
+Step6-StepSeqNode/samples/.DS_Store
+Step3-NodeFiles/my files/.DS_Store
+Step7-StepSeqChords/.DS_Store
+Step5-expressServer/.DS_Store
+Step4-NodeMySamples/.DS_Store
+Step6-StepSeqNode/.DS_Store
+Step3-NodeFiles/.DS_Store
+.DS_Store
+Step7-StepSeqChords/samples/.DS_Store
+Step7-StepSeqChords/samples/Alto Flute/.DS_Store
+Step7-StepSeqChords/package.json
+Step5-expressServer/package.json
+Step4-NodeMySamples/package.json
+Step6-StepSeqNode/package.json
+Step3-NodeFiles/package.json
+/Step6-StepSeqNode/node_modules
+/Step5-expressServer/node_modules
+/Step7-StepSeqChords/node_modules
+Step3-NodeFiles/package-lock.json
+Step6-StepSeqNode/package-lock.json
+Step4-NodeMySamples/package-lock.json
+Step5-expressServer/package-lock.json
+Step7-StepSeqChords/package-lock.json

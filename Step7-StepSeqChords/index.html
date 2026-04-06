@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tone.js Step Sequencer</title>
+    <script src="http://unpkg.com/tone"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tonal/browser/tonal.min.js"></script>
+    <script src="app_node_chord_samples.js" type="module"></script>
+    <link href="style.css" rel="stylesheet">
+
+</head>
+<body>
+    <div class="app">
+        <h1>Tone.js 16-Step Sequencer</h1>
+        <p>
+            13 pitches from C4 up through C5 on a 16-step 16th-note grid. This version uses a simple Tone.js synth and a recursive <code>setTimeout</code>-based clock so the BPM slider updates immediately while it plays.
+        </p>
+
+        <div class="controls">
+            <div class="control-group">
+                <button id="audio-button">Enable Audio</button>
+            </div>
+
+            <div class="control-group">
+                <button id="play-button">Play</button>
+                <button id="stop-button">Stop</button>
+                <button id="clear-button">Clear Grid</button>
+            </div>
+
+            <div class="control-group">
+                <label for="bpm-slider">BPM</label>
+                <input id="bpm-slider" type="range" min="40" max="220" value="120" />
+                <span id="bpm-value">120</span>
+            </div>
+            <div class="control-group">
+                <select id="soundSelect">
+                </select>
+            </div>
+            <div class="control-group">
+                <select id="chordSelect">
+                </select>
+            </div>
+
+            <div class="small" id="status">Audio not enabled yet.</div>
+        </div>
+
+        <div class="sequencer-wrapper">
+            <div id="sequencer" class="sequencer"></div>
+            <div class="legend">Click cells to toggle notes on and off.</div>
+        </div>
+    </div>
+
+
+</body>
+</html>
